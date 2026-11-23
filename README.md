@@ -6,9 +6,12 @@ Interested in **AI/ML systems**: building reliable software that puts models int
 
 **Backend:** Java · Spring Boot · Kafka · gRPC · Redis · Flyway · .NET Framework (ASP.NET Web API 2, Entity Framework 6)
 **Data:** Oracle · SQL Server · PostgreSQL
-**ML:** Python · computer vision (YOLO object detection)
+**ML:** Python · FastAPI · scikit-learn · computer vision (YOLO object detection)
 
-### Featured
-- [**payment-ledger-service**](https://github.com/marvinds1/payment-ledger-service): double-entry ledger with idempotent transfers, deadlock-free locking and a transactional outbox to Kafka (Spring Boot, PostgreSQL, Testcontainers)
+### What I build here
+Backend services for the payment domain, focused on the parts banking systems have to get right:
+money that is never created or lost, retries that never charge twice, reconciliation against bank statements,
+currency conversion with exact rounding, and ML-based fraud scoring served in real time.
+Each project ships with tests against real infrastructure (Testcontainers), CI and Docker — see the pinned repositories.
 
 📫 [LinkedIn](https://www.linkedin.com/in/rifqiafwan/)
