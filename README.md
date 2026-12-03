@@ -1,6 +1,6 @@
 ## Hi, I'm Rifqi 👋
 
-Professional in the financial services industry. On my own time I build open-source backend services for the payment domain.
+Backend engineering and solution design for digital banking products in the financial services industry (Java/Spring Boot, .NET; employer details kept confidential).
 Computer Science graduate from **Universitas Gadjah Mada**, with undergraduate research in deep learning for medical imaging.
 Interested in **AI/ML systems**: building reliable software that puts models into production.
 
