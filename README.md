@@ -1,6 +1,6 @@
 ## Hi, I'm Rifqi 👋
 
-Software Engineer at **Bank Mandiri**, working on backend services and solution design for digital banking.
+Professional in the financial services industry. On my own time I build open-source backend services for the payment domain.
 Computer Science graduate from **Universitas Gadjah Mada**, with undergraduate research in deep learning for medical imaging.
 Interested in **AI/ML systems**: building reliable software that puts models into production.
 
