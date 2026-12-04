@@ -1,6 +1,6 @@
 ## Hi, I'm Rifqi 👋
 
-Backend engineering and solution design for digital banking products in the financial services industry (Java/Spring Boot, .NET; employer details kept confidential).
+Software Engineer at **Bank Mandiri**, working on backend services and solution design for digital banking products (Java/Spring Boot, .NET).
 Computer Science graduate from **Universitas Gadjah Mada**, with undergraduate research in deep learning for medical imaging.
 Interested in **AI/ML systems**: building reliable software that puts models into production.
 
